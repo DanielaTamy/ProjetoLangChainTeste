@@ -1,0 +1,7 @@
+crewai
+openai
+pypdf
+pandas
+openpyxl
+python-dotenv
+tqdm
